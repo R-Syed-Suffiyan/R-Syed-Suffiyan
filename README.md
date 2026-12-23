@@ -13,7 +13,7 @@ I have hands-on experience in deep learning, computer vision and NLP through aca
 - **B.E. in Computer Science and Engineering**
 - Global Academy of Technology, Bengaluru
 - Graduated: 2025
-- CGPA: **9.68/10**
+- CGPA: **9.67/10**
 
 ## 🧠 Areas of Interest
 
@@ -108,6 +108,8 @@ MERN Stack | Backend Engineering
 ## 📫 Connect With Me
 
 - Email: syedsuffiyan2003@gmail.com
+- LinkedIn: [R-Syed-Suffiyan](https://linkedin.com/in/syed-suffiyan)
 - GitHub: [R-Syed-Suffiyan](https://github.com/R-Syed-Suffiyan)
+- Portfolio: [R-Syed-Suffiyan](https://syedsuffiyan.vercel.app/)
 
 *Always learning, building and exploring the possibilities of AI and software engineering.*
